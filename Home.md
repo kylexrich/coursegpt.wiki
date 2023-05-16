@@ -1,5 +1,6 @@
-Welcome to the coursegpt wiki!
-# Project Folder Structure
+# Welcome to the coursegpt wiki!
+
+## Project Folder Structure
 
 Our project is organized into two main directories: `client` and `server`.
 
@@ -22,7 +23,7 @@ Our project is organized into two main directories: `client` and `server`.
   - index.js
 
 
-## Client Directory
+### Client Directory
 
 This directory holds all of the frontend code related to React.js.
 
@@ -45,7 +46,7 @@ This directory holds all of the frontend code related to React.js.
   - `index.js` - This is the JavaScript entry point.
 
 
-## Server Directory
+### Server Directory
 
 This directory contains all the backend code related to Express.js and Node.js.
 
