@@ -62,4 +62,27 @@ Fields:
 
 - `user`: Required reference to the `User` document of the user giving the feedback.
 - `message`: Required reference to the `Message` document that the feedback is for.
-- `rating`: Required number between 
+- `rating`: Required number between 1 and 5 representing the rating of the message.
+- `comment`: String for additional comments about the message. Defaults to an empty string.
+
+### CourseSchema
+
+The `CourseSchema` represents a course offered by a school.
+
+Fields:
+
+- `courseName`: Required string for the name of the course.
+- `courseCode`: Required string for the course code.
+- `department`: Required string for the department the course belongs to.
+- `school`: Reference to the `School` document that offers the course.
+- `promptTemplates`: Array of strings for GPT-3 prompt templates related to the course.
+
+### ChatSchema
+
+The `ChatSchema` represents a chat between a user and a CourseGPT.
+
+Fields:
+
+- `user`: Reference to the `User` document of the user in the chat.
+- `messages`: Array of references to `Message` documents sent in the chat.
+- `course`: Reference to the `Course` document that the chat is related to.
