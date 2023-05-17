@@ -1,6 +1,6 @@
 ## MongoDB Schemas
 
-### UserSchema
+### User
 
 The `UserSchema` represents a user of the system. 
 
